@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            text-align: center;
+        }
+
+        table {
+            width: 60%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #999;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #d9ead3;
+        }
+
+        .marks {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Marks Record</h1>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th class="marks">Marks</th>
+        </tr>
+        <tr>
+            <td>Ali</td>
+            <td>Math</td>
+            <td class="marks">85</td>
+        </tr>
+        <tr>
+            <td>Aisha</td>
+            <td>Science</td>
+            <td class="marks">92</td>
+        </tr>
+        <tr>
+            <td>Ahmed</td>
+            <td>English</td>
+            <td class="marks">78</td>
+        </tr>
+        <tr>
+            <td>Fatima</td>
+            <td>Computer</td>
+            <td class="marks">88</td>
+        </tr>
+    </table>
+</body>
+</html>
